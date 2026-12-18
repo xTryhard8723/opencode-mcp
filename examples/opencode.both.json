@@ -1,0 +1,36 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "timeout": {
+      "startup": 30000,
+      "catalog": 30000,
+      "execution": 300000
+    },
+    "servers": {
+      "outlook": {
+        "type": "local",
+        "command": [
+          "C:\\Users\\<you>\\tools\\outlook-com-mcp\\.venv\\Scripts\\python.exe",
+          "-m",
+          "outlook_com_mcp"
+        ],
+        "environment": {
+          "PYTHONIOENCODING": "utf-8",
+          "OUTLOOK_MCP_ALLOWED_DOMAINS": "examplecorp.com",
+          "OUTLOOK_MCP_ALLOW_SEND": "0"
+        }
+      },
+      "local-office": {
+        "type": "local",
+        "command": [
+          "node",
+          "C:\\Users\\<you>\\tools\\local-office-mcp\\dist\\index.js"
+        ],
+        "environment": {
+          "PYTHON": "C:\\Users\\<you>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+          "TEAMS_CACHE_TTL": "300"
+        }
+      }
+    }
+  }
+}

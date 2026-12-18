@@ -1,0 +1,23 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "timeout": {
+      "startup": 30000,
+      "catalog": 30000,
+      "execution": 300000
+    },
+    "servers": {
+      "local-office": {
+        "type": "local",
+        "command": [
+          "node",
+          "C:\\Users\\<you>\\tools\\local-office-mcp\\dist\\index.js"
+        ],
+        "environment": {
+          "PYTHON": "C:\\Users\\<you>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+          "TEAMS_CACHE_TTL": "300"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "outlook": {
+        "type": "local",
+        "command": [
+          "C:\\Users\\<you>\\tools\\outlook-com-mcp\\.venv\\Scripts\\python.exe",
+          "-m",
+          "outlook_com_mcp"
+        ],
+        "environment": {
+          "PYTHONIOENCODING": "utf-8",
+          "OUTLOOK_MCP_ALLOWED_DOMAINS": "examplecorp.com",
+          "OUTLOOK_MCP_ALLOW_SEND": "0"
+        }
+      }
+    }
+  }
+}
